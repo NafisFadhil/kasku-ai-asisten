@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        background-color: #F6F8F7;
+        color: #162420;
+        font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    }
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
